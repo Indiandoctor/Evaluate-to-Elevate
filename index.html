@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making Numbers Speak: toolkit · Evaluate to Elevate</title>
+<meta name="description" content="Free toolkit for the session on quantitative data analysis and statistical interpretation in program evaluation, AIU-KAHER Evaluate to Elevate, 9 December 2026.">
+<style>
+@font-face{font-family:Caveat;font-weight:700;src:url(fonts/caveat-700.woff2) format('woff2')}
+@font-face{font-family:Kalam;font-weight:400;src:url(fonts/kalam-400.woff2) format('woff2')}
+@font-face{font-family:Kalam;font-weight:700;src:url(fonts/kalam-700.woff2) format('woff2')}
+:root{--ink:#1F2D3A;--teal:#1F8A7E;--blue:#2F5F96;--amber:#D98E1F;--red:#C0392B;--muted:#4A5A68;--chalk:#22313B}
+*{box-sizing:border-box}
+body{margin:0;font-family:Kalam,cursive;color:var(--ink);font-size:18px;line-height:1.45;background-color:#fff;
+ background-image:linear-gradient(#dce7f1 1px,transparent 1px),linear-gradient(90deg,#dce7f1 1px,transparent 1px);background-size:22px 22px}
+header{background:var(--chalk);color:#fff;padding:28px 20px 26px;border-bottom:4px double #e8eef2}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+.top{display:flex;gap:18px;align-items:center}
+.top img{height:84px;width:auto}
+h1{font-family:Caveat;font-size:54px;line-height:1;margin:0}
+.tag{color:#F2B33D;font-size:21px;margin:8px 0 4px}
+.by{color:#e8eef2;font-size:16px}
+h2{font-family:Caveat;font-size:36px;margin:34px 0 10px;line-height:1}
+.box{background:rgba(255,255,255,.93);border:2.5px solid var(--c,#1F2D3A);border-radius:6px 14px 8px 12px/12px 6px 14px 8px;padding:14px 18px;box-shadow:4px 5px 0 -1px rgba(31,45,58,.18);margin:12px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card h3{font-family:Caveat;font-size:27px;margin:0 0 4px;color:var(--c)}
+.card p{margin:0 0 10px}
+a.btn{display:inline-block;font-weight:700;color:#fff;background:var(--c);padding:6px 14px;border-radius:12px 6px 12px 6px;text-decoration:none;margin:2px 6px 2px 0}
+a.btn:hover{filter:brightness(1.1)}
+table{border-collapse:collapse;width:100%;font-size:16px;background:#fff}
+th,td{border:1px solid #8A9AA8;padding:7px 8px;text-align:left;vertical-align:middle}
+th{background:var(--blue);color:#fff} th.tl{background:var(--teal)} td.rh{background:#EEF1F4;font-weight:700}
+.scroll{overflow-x:auto}
+ul{padding-left:22px;margin:6px 0} li{margin:3px 0}
+.note{color:var(--muted);font-size:15px}
+footer{margin:40px 0 30px;color:var(--muted);font-size:15px;text-align:center}
+@media(max-width:600px){h1{font-size:42px}.top img{height:62px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><img src="assets/logo.png" alt="SSR Medical College crest" onerror="this.remove()">
+  <div><h1>Making Numbers Speak</h1>
+  <div class="tag">Quantitative data analysis and statistical interpretation in program evaluation</div></div></div>
+ <div class="by">Dr. Harshal Sabane · Professor and Head, Department of Community Medicine, and Chief Convener, Medical Education Unit, SSR Medical College, Mauritius<br>
+ AIU-KAHER AADC national program “Evaluate to Elevate” · Day 3 · 9 December 2026</div>
+</div></header>
+
+<main class="wrap">
+<h2>Your toolkit</h2>
+<p>Everything from the session, free to download and use in your own teaching. The dataset is illustrative: it was made up for teaching and contains no real participants.</p>
+<div class="cards">
+ <div class="box card" style="--c:#2F5F96"><h3>Handout 1: Which test?</h3><p>One page: four questions in order, the test chart, what to report with each test.</p><a class="btn" href="files/Handout_1_Which_test.pdf">PDF</a></div>
+ <div class="box card" style="--c:#C0392B"><h3>Handout 2: Interpret &amp; report</h3><p>Three numbers to report, traps checklist, sentence templates, a model results paragraph and a crossword.</p><a class="btn" href="files/Handout_2_Interpreting_and_reporting.pdf">PDF</a></div>
+ <div class="box card" style="--c:#1F8A7E"><h3>Handout 3: jamovi quick-start</h3><p>Click-by-click steps for every analysis in the session, with the results you should see, plus three practice questions.</p><a class="btn" href="files/Handout_3_jamovi_quick_start.pdf">PDF</a></div>
+ <div class="box card" style="--c:#D98E1F"><h3>Practice dataset</h3><p>40 teachers, pre/post scores, a Likert item, a yes/no rating and feedback items. The Excel file has a data dictionary.</p><a class="btn" href="files/Workshop_evaluation_data.csv">CSV</a><a class="btn" href="files/Workshop_evaluation_data.xlsx">Excel</a></div>
+ <div class="box card" style="--c:#4A5A68"><h3>The slides</h3><p>The session slides as a PDF.</p><a class="btn" href="files/Making_Numbers_Speak_slides.pdf">PDF</a></div>
+</div>
+
+<h2>Which test? (quick view)</h2>
+<div class="box" style="--c:#1F2D3A"><div class="scroll"><table>
+ <tr><th>Outcome</th><th>2 separate groups</th><th>3+ separate groups</th><th class="tl">Same people twice</th><th>Relationship</th></tr>
+ <tr><td class="rh">Score, roughly symmetric</td><td>Independent t-test</td><td>One-way ANOVA</td><td>Paired t-test</td><td>Pearson r</td></tr>
+ <tr><td class="rh">Score skewed, or ordinal (one Likert item)</td><td>Mann-Whitney U</td><td>Kruskal-Wallis</td><td>Wilcoxon signed-rank</td><td>Spearman rho</td></tr>
+ <tr><td class="rh">Categories (yes/no)</td><td>Chi-square (Fisher’s exact if counts are small)</td><td>Chi-square</td><td>McNemar</td><td>—</td></tr>
+</table></div>
+<p style="margin:10px 0 0"><b style="color:var(--red)">Always report the effect size and its 95% confidence interval with the exact p-value.</b></p></div>
+
+<h2>Five rules to take home</h2>
+<div class="box" style="--c:#1F8A7E"><ul>
+ <li>Start with the question; the type of data and the design choose the test.</li>
+ <li>Describe first: n, missing data, the shape of the data, and the spread of Likert answers.</li>
+ <li>Report the effect size and 95% CI with the exact p, never p alone.</li>
+ <li>Not significant is not the same as no difference. Significant is not the same as important.</li>
+ <li>Name the traps (ceiling, regression to the mean, response shift, no comparison group) and the Kirkpatrick level your data reach.</li>
+</ul></div>
+
+<h2>Free software and short reads</h2>
+<div class="cards">
+ <div class="box card" style="--c:#2F5F96"><h3>Software</h3><ul>
+  <li><a href="https://www.jamovi.org">jamovi</a>: free, point-and-click (desktop or cloud)</li>
+  <li><a href="https://jasp-stats.org">JASP</a>: free, similar menus</li>
+  <li>G*Power: free sample-size and power calculator</li></ul></div>
+ <div class="box card" style="--c:#D98E1F"><h3>Read next</h3><ul>
+  <li>Sullivan GM, Feinn R. <a href="https://doi.org/10.4300/JGME-D-12-00156.1">Using effect size, or why the P value is not enough</a>. J Grad Med Educ. 2012;4(3):279–82.</li>
+  <li>Sullivan GM, Artino AR Jr. <a href="https://doi.org/10.4300/JGME-5-4-18">Analyzing and interpreting data from Likert-type scales</a>. J Grad Med Educ. 2013;5(4):541–2.</li>
+  <li>Norman G. Likert scales, levels of measurement and the “laws” of statistics. Adv Health Sci Educ. 2010;15(5):625–32.</li>
+  <li>Wasserstein RL, Lazar NA. The ASA statement on p-values. Am Stat. 2016;70(2):129–33.</li></ul></div>
+</div>
+<p class="note">Questions after the session are welcome through the program coordinators at AIU-KAHER AADC, Belagavi.</p>
+</main>
+<footer>© 2026 Dr. Harshal Sabane, SSR Medical College, Mauritius. Free to use for teaching with acknowledgement.</footer>
+</body>
+</html>

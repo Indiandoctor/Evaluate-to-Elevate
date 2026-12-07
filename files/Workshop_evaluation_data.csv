@@ -1,0 +1,41 @@
+ID,Discipline,Pre_score,Post_score,Confidence_pre,Confidence_post,Competent_pre,Competent_post,Relevance,Pace_right
+P01,Health,10,15,2,3,No,Yes,4,1
+P02,Health,8,16,2,3,No,Yes,3,2
+P03,Health,8,10,3,4,No,Yes,3,2
+P04,Health,17,20,2,4,No,No,5,5
+P05,Health,15,18,2,4,No,No,4,3
+P06,Health,13,19,2,3,No,Yes,4,2
+P07,Health,9,12,2,3,No,No,5,2
+P08,Health,12,19,3,4,No,Yes,4,3
+P09,Health,10,10,3,3,No,No,3,3
+P10,Health,8,15,2,3,No,No,3,1
+P11,Health,12,18,4,5,No,Yes,4,2
+P12,Health,9,10,2,4,Yes,No,5,1
+P13,Health,9,,3,,No,,,
+P14,Health,7,14,2,3,No,No,5,2
+P15,Health,11,15,2,4,No,Yes,3,4
+P16,Health,9,15,2,3,No,Yes,4,5
+P17,Engineering,11,20,2,5,No,Yes,4,2
+P18,Engineering,18,20,2,3,No,Yes,3,2
+P19,Engineering,10,13,2,4,Yes,No,5,4
+P20,Engineering,7,9,2,2,Yes,Yes,5,4
+P21,Engineering,12,17,1,2,Yes,Yes,4,4
+P22,Engineering,10,14,2,3,No,Yes,4,3
+P23,Engineering,10,14,3,4,No,Yes,4,2
+P24,Engineering,11,15,3,4,Yes,Yes,3,4
+P25,Engineering,7,12,3,3,No,Yes,5,4
+P26,Engineering,12,14,4,5,No,Yes,3,1
+P27,Engineering,15,15,3,3,No,Yes,4,3
+P28,Engineering,5,3,2,5,No,Yes,4,5
+P29,Arts & Commerce,5,12,4,5,No,Yes,4,5
+P30,Arts & Commerce,17,19,2,4,No,Yes,3,4
+P31,Arts & Commerce,12,19,3,3,Yes,Yes,3,2
+P32,Arts & Commerce,10,14,2,4,No,No,4,4
+P33,Arts & Commerce,13,15,3,3,Yes,Yes,4,4
+P34,Arts & Commerce,12,,1,,No,,,
+P35,Arts & Commerce,10,14,3,4,No,Yes,4,5
+P36,Arts & Commerce,10,11,2,3,No,Yes,5,4
+P37,Arts & Commerce,9,11,2,3,No,No,5,3
+P38,Arts & Commerce,12,20,4,5,No,No,4,1
+P39,Arts & Commerce,6,11,3,5,No,Yes,5,3
+P40,Arts & Commerce,8,13,2,3,No,No,4,3
